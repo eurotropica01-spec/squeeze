@@ -1,8 +1,8 @@
 {
   "$schema": "squeeze-tape-v0",
-  "generatedAt": "2026-12-24T22:49:23.002Z",
+  "generatedAt": "2026-12-25T05:54:38.784Z",
   "chainId": 4663,
-  "block": 145972861,
+  "block": 146181197,
   "rpc": "https://rpc.mainnet.chain.robinhood.com",
   "note": "v0 Setup Score on proxy data. This is NOT short interest — that requires the borrow market to exist. Short-interest fields are null by design.",
   "model": {
